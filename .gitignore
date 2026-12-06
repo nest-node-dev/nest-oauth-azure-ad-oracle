@@ -1,0 +1,22 @@
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+
+# local configuration and secrets
+.env
+.env.*
+!.env.example
+
+# Oracle wallet / TLS material
+wallet/
+*.sso
+*.p12
+*.pem
+
+# editor and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
